@@ -4,7 +4,11 @@ Note: Very early draft.  This idea was first proposed as an OpenDRR administrati
 
 1. Design a new <abbr title="Deterministic Seismic Hazard Assessment">DSRA</abbr> scenario
 
-2. Generate scenario Hazard, Damage, Consequence, and Risk outputs, and upload the resulting CSV and log files to the FINISHED/ directory in the OpenDRR/earthquake-scenarios repo
+2. a) Generate scenario Hazard, Damage, Consequence, and Risk outputs, and upload the resulting CSV and log files to the FINISHED/ directory in the OpenDRR/earthquake-scenarios repo
+
+   b) Run TakeSnapshot.py for each new scenario, using values from the .csv filenames
+
+   c) Run FinishedMap.sh
 
 3. Create/modify the necessary PostGIS SQL and Python scripts (in the OpenDRR/model-factory repo) to process 
 
@@ -16,11 +20,13 @@ Note: Very early draft.  This idea was first proposed as an OpenDRR administrati
 
 7. Elasticdump
 
-8. Vector tiles generation using GeoServer (or Tippecanoe, ogr2ogr, etc.)
+8. Generate geopackages
 
-9. Add the new DSRA scenarios to WordPress (by HabitatSeven initially)
+9. Vector tiles generation using GeoServer (or Tippecanoe, ogr2ogr, etc.)
 
-10. Deploy to AWS for RiskProfiler, Kibana dashboard, etc. (Arash)
+10. Add the new DSRA scenarios to WordPress (by HabitatSeven initially)
+
+11. Deploy to AWS for RiskProfiler, Kibana dashboard, etc. (Arash)
 
 ## Detailed Process
 
@@ -30,13 +36,26 @@ Note: Very early draft.  This idea was first proposed as an OpenDRR administrati
 
 (usually by our Research Scientists and Earthquake Scenarios Analysts)
 
-### 2. Generate scenario Hazard, Damage, Consequence, and Risk outputs
+### 2. a) Generate scenario Hazard, Damage, Consequence, and Risk outputs
 
 Generate scenario Hazard, Damage, Consequence, and Risk outputs using the Canadian datasets and functions produced by NRCan and partners.
 
 This is done by running [scripts/run_OQStandard.sh](https://github.com/OpenDRR/earthquake-scenarios/blob/master/scripts/run_OQStandard.sh) which calls OpenQuake v3.11 and other post-processing Python scripts (consequences?  weighted average?) to complete calculations resulting in HDF5 DataStores (in oqdata) and CSV files (which are eventually uploaded (`git push`) to the [earthquake-scenarios/FINISHED](https://github.com/OpenDRR/earthquake-scenarios/tree/master/FINISHED) directory.
 
 (usually by our Research Scientists and Earthquake Scenarios Analysts)
+
+   b) Run TakeSnapshot.py for each new scenario, using values from the .csv filenames
+
+cd into FINISHED directory
+
+run python3 ../scripts/TakeSnapshot.py {scenario name} {EXPO} {HAZ} {DMGb0} {LOSSb0} {LOSSr1}
+* EXPO (b or s) from last letter of scenario .csv file names
+* HAZ from s_shakemap .csv filename
+* DMGb0 from s_dmgbyasset .csv filename following b0_
+* LOSSb0 from s_lossesbyasset .csv filename following b0_
+* LOSSr1 from s_lossesbyasset .csv filename following r1_
+
+c) Run FinishedMap.sh from FINISHED directory
 
 ### 3. TODO
 
