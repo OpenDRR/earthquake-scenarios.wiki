@@ -36,7 +36,9 @@ Note: Very early draft.  This idea was first proposed as an OpenDRR administrati
 
 (usually by our Research Scientists and Earthquake Scenarios Analysts)
 
-### 2. a) Generate scenario Hazard, Damage, Consequence, and Risk outputs
+### 2. Generate outputs and summaries
+
+a) Generate scenario Hazard, Damage, Consequence, and Risk outputs
 
 Generate scenario Hazard, Damage, Consequence, and Risk outputs using the Canadian datasets and functions produced by NRCan and partners.
 
