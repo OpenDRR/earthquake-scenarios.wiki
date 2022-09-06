@@ -50,10 +50,11 @@ This is done by running [scripts/run_OQStandard.sh](https://github.com/OpenDRR/e
 
 cd into FINISHED directory
 
-run python3 ../scripts/TakeSnapshot.py {scenario name} {EXPO} {HAZ} {DMGb0} {LOSSb0} {LOSSr1}
+run python3 ../scripts/TakeSnapshot.py {scenario name} {EXPO} {HAZ} {DMGb0} {DMGr1} {LOSSb0} {LOSSr1}
 * EXPO (b or s) from last letter of scenario .csv file names
 * HAZ from s_shakemap .csv filename
 * DMGb0 from s_dmgbyasset .csv filename following b0_
+* DMGr1 from s_lossesbyasset .csv filename following r1_
 * LOSSb0 from s_lossesbyasset .csv filename following b0_
 * LOSSr1 from s_lossesbyasset .csv filename following r1_
 
