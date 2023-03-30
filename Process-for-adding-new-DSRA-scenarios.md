@@ -2,6 +2,8 @@
 
 Status: Work-in-progress early draft, last updated on 30 Mar 2023
 
+Please click on ▶/▲ to expand/collapse each section.
+
 <details>
 <summary><h2>1. Design a new DSRA scenario and run OpenQuake</h2></summary>
 
