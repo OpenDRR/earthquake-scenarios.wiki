@@ -1,6 +1,6 @@
 # Process for Adding New DSRA Scenarios
 
-Status: Work-in-progress early draft, last updated on 27 Mar 2023
+Status: Work-in-progress early draft, last updated on 30 Mar 2023
 
 <details>
 <summary><h2>1. Design a new DSRA scenario and run OpenQuake</h2></summary>
@@ -44,7 +44,56 @@ Please refer to [DraftOF_RunningOQCanada.pdf](https://github.com/OpenDRR/earthqu
 </details>
 
 <details open>
-<summary><h2>2. Generate outputs and summaries for GitHub Pages?</h2></summary>
+<summary><h2>2. Fix-up and create PR for new DSRA scenarios (e.g. by Jeremy)</h2></summary>
+
+### Background
+
+- Anthony simply duplicated Jeremy Rimando Google Drive structure and made no attempt to make it fit OpenDRR/earthquake-scenarios
+- Damon created OpenDRR/DSRA-processing to automate the fix-up and addition of these scenarios to OpenDRR/earthquake-scenarios
+- Tiegan checked the validity of each scenarios, and determined that 17 of the scenarios are good for publishing right now.
+- 4 of the scenarios were added in October (?) 2022; 3 of which are subsequently renamed (awaiting PR review in late March 2023):
+  1. ~~ACM7p4_BurwashLanding~~ ACM7p4_DenaliFault (No. 3)
+  2. ~~ACM4p9_Capilano5~~ ACM4p9_GeorgiaStraitFault (No. 4)
+  3. SCM5p0_Montreal (No. 7)
+  4. ~~SCM5p5_Ottawa~~ SCM5p5_ConstanceBay (No. 9)
+- 13 are being added (March – April 2023), see https://github.com/OpenDRR/earthquake-scenarios/issues/74#issuecomment-1410705741
+
+
+* https://github.com/OpenDRR/DSRA-processing/blob/main/README.md
+
+> # DSRA-processing
+> For processing of new scenarios before moving them to earthquake-scenarios repo
+>
+> Steps:
+>
+> 1. Create new branch - use format "scenarios-Y.M.D.Time", ex. scenarios-2022.09.13.1126
+>
+> 2. Add scenario files to their respective directories:
+>     - 7 files (.csv or .xz) per scenario to /FINISHED: s_consequnces b0 and r1, s_dmgbyasset b0 and r1, s_lossesbyasset b0 and r1, and s_shakemap
+>     - 5 files (.ini) per scenario to /initializations: s_Damage b0 and r1, s_Hazard, s_Risk b0 and r1
+>     - One rupture_ .xml file per scenario to /ruptures
+>
+> 3. Delete the README.md files in those three directories.
+>
+> 4. Push new branch, github action will process the files, and open PR to merge new scenarios in earthquake-scenarios repo.
+>
+> 5. Branch can then be used for stack build to generate data for added scenarios.
+
+### What Anthony learned from Damon’s observations and insights:
+
+- "One rupture_ .xml file per scenario to /ruptures, so that's why Tiegan uses the rupture file name (and not the initialization files) to refer to certain events!
+
+### Brainstorming: How Anthony deviates from Damon’s procedure (or to elaborate on the procedure)
+
+- Instead of scenarios-Y.M.D.Time, I tend to use what I call the "codename" of the event.
+- Try to create a branch for each scenario (like Damon does), but will see if I can "stack" (rebase) them on top of one another to create one big PR
+- If there are any large files, may need to commit them over several commits... (maybe not needed here because we are using Git LFS?) to be confirmed
+- TODO
+
+</details>
+
+<details open>
+<summary><h2>3. Generate outputs and summaries for GitHub Pages?</h2></summary>
 
 ### Goals
 
@@ -117,17 +166,17 @@ Generate the necessary summary, map preview, etc. for:
 </details>
 
 <details>
-<summary><h2>3. Update scripts in OpenDRR/model-factory</h2></summary>
+<summary><h2>4. Update scripts in OpenDRR/model-factory</h2></summary>
 
 Create/modify SQL and Python scripts in the OpenDRR/model-factory repository where necessary for the new DSRA scenarios.
 </details>
 
 <details>
-<summary><h2>4. Update pygeoapi config file</h2></summary>
+<summary><h2>5. Update pygeoapi config file</h2></summary>
 </details>
 
 <details>
-<summary><h2>5. Do the “Stack build” at OpenDRR/opendrr-api</h2></summary>
+<summary><h2>6. Do the “Stack build” at OpenDRR/opendrr-api</h2></summary>
 
 TODO
 
@@ -136,7 +185,7 @@ TODO
 </details>
 
 <details>
-<summary><h2>6. Import to Elasticsearch</h2></summary>
+<summary><h2>7. Import to Elasticsearch</h2></summary>
 
 TODO
 
@@ -144,19 +193,19 @@ This is part of the “stack build”
 </details>
 
 <details>
-<summary><h2>7. Export Elasticsearch indices using Elasticdump</h2></summary>
+<summary><h2>8. Export Elasticsearch indices using Elasticdump</h2></summary>
 
 TODO
 </details>
 
 <details>
-<summary><h2>8. Generate GeoPackage files (?)</h2></summary>
+<summary><h2>9. Generate GeoPackage files (?)</h2></summary>
 
 TODO (Is this the right place?)
 </details>
 
 <details>
-<summary><h2>9. Generate vector tiles</h2></summary>
+<summary><h2>10. Generate vector tiles</h2></summary>
 
 TODO
 
@@ -164,13 +213,13 @@ Using GeoServer (or Tippecanoe, ogr2ogr, etc.)
 </details>
 
 <details>
-<summary><h2>10. Add the new DSRA scenarios to WordPress (by HabitatSeven initially)</h2></summary>
+<summary><h2>11. Add the new DSRA scenarios to WordPress (by HabitatSeven initially)</h2></summary>
 
 TODO
 </details>
 
 <details>
-<summary><h2>11. Deploy to AWS for RiskProfiler, Kibana dashboard, etc. (Arash)</h2></summary>
+<summary><h2>12. Deploy to AWS for RiskProfiler, Kibana dashboard, etc. (Arash)</h2></summary>
 
 TODO
 
