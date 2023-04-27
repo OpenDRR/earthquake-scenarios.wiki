@@ -502,6 +502,8 @@ Generate the necessary summary, map preview, etc. for:
       ../scripts/TakeSnapshot.py SCM5p5_ConstanceBay b 118 119 120 121 122
       ```
 
+      Update: As of 2023-04-20, there is now a faster and more automatic method using ../scripts/run-TakeShapshot.  Edit the `scenarios` array therein, and run the script, and commit the new or updated FINISHED/*.{md,png} files.
+
 2. Run ../scripts/FinishedMap.sh from FINISHED directory
 
    which updates FinishedScenarios{,Fr}.geojson, FinishedScenarios.md and scenarios.csv files.
@@ -517,8 +519,11 @@ Generate the necessary summary, map preview, etc. for:
 4. Edit docs/_pages/{en,fr}/dsra_scenario_map.md to fix map extents
 
 5. Commit GeoPackage files in FINISHED/geopackages/ directory.
+   Don’t forget scenarios_scenario_extents.zip which is found in Will’s OneDrive, e.g:
+   - indicators/3._earthquake_scenarios/scenario_info/shakemap_scenario_extents.zip
+   - indicators/3._earthquake_scenarios/13_new_scenarios_Apr2023/scenario_info/shakemap_scenario_extents.zip
 
-   (TODO: Explain why; is it for Downloads on GitHub Pages?  Are the files made available via release assets?  Which GitHub Actions workflow?)
+   They are automatically uploaded as release assets (.github/workflows/generate_assets.yml) when a new release is published, and made available for download from GitHub Pages.
 
 6. Run Jekyll locally to preview the GitHub Pages
 
@@ -540,23 +545,47 @@ Generate the necessary summary, map preview, etc. for:
     - TODO: more checks?
 </details>
 
-<details>
-<summary><h2>4. Update scripts in OpenDRR/model-factory</h2></summary>
 
-Create/modify SQL and Python scripts in the OpenDRR/model-factory repository where necessary for the new DSRA scenarios.
+<details open>
+<summary><h2>4. “Merge” Pull Request, upload release assets, check GitHub Pages</h2></summary>
+
+- Create/update CHANGELOG.md especially when there are renames that would introduce breaking changes.
+- “Merge” pull request
+  - Anthony personally prefers doing it from the command-line to avoid merge bubbles, e.g. `git push origin feature-branch:master`
+- Draft a new release, creating a new tag (e.g. `v1.2.1`), and publish it.
+- Check to make sure the release assets are uploaded correctly by the “Upload release assets” GitHub Actions workflow.
+- Check number of assets
+  - e.g. Why are there 197 assets for v1.2.0 and v1.2.1?
+    - 9 scenarios, each normally with 7 CSV files and 14 zipped GeoPackage files:  9×(7+14) = 189
+    - 2 extra (test?) ShakeMap MMI (Modified Mercalli Intensity) CSV files, see scripts/convert_to_MMI.py:
+      - s_shakemap_ACM7p0_GeorgiaStraitFault_124_MMI.csv
+      - s_shakemap_ACM7p3_LeechRiverFullFault_107_MMI.csv
+    - 2 Excel spreadsheet files:
+      - dsra_attributes_en.xlsx
+      - dsra_attributes_fr.xlsx
+    - 1 extra CSV file: scenarios.csv
+    - 1 extra ZIP file: shakemap_scenario_extents.zip
+    - 2 Source code archives (.tar.gz, .zip)
+
+
+
 </details>
 
 <details>
-<summary><h2>5. Update pygeoapi config file</h2></summary>
-</details>
-
-<details>
-<summary><h2>6. Do the “Stack build” at OpenDRR/opendrr-api</h2></summary>
+<summary><h2>5. Do the “Stack build” at OpenDRR/opendrr-api</h2></summary>
 
 TODO
 
 1. python/build_exposure_ancillary.sh
 2. python/add_data.sh
+
+Where necessary:
+- Update scripts in OpenDRR/model-factory
+  - Create/modify SQL and Python scripts in the OpenDRR/model-factory repository where necessary for the new DSRA scenarios.
+- Update/generate pygeoapi config file
+
+
+
 </details>
 
 <details>
