@@ -604,7 +604,11 @@ TODO
 
 <details>
 <summary><h2>9. Generate GeoPackage files</h2></summary>
-Currently, the GeoPackages are generated after a successful stack build on a windows environment a batch file. The batch file relies on: [GDAL ogr2ogr](https://gdal.org/programs/ogr2ogr.html) and [7zip](https://www.7-zip.org/).
+Currently, the GeoPackages are generated after a successful stack build on a windows environment a batch file. The batch file relies on the system having installed below:
+
+- [GDAL ogr2ogr](https://gdal.org/programs/ogr2ogr.html)
+
+- [7zip](https://www.7-zip.org/)
 
 The batch file uses ogr2ogr to convert the tables from the PostgreSQL database into GeoPackages and 7zip to compress the GeoPackages afterward. The names of the GeoPackages are based on the same names in the PostgreSQL tables.
 
@@ -675,7 +679,12 @@ In the script, the following outputs are generated per scenario:
 </details>
 <details>
 <summary><h2>10. Generate vector tiles</h2></summary>
-The vector tiles are generated from the GeoPackages using [GeoServer](https://geoserver.org/) and the [Vector Tiles Extension](https://docs.geoserver.org/stable/en/user/extensions/vectortiles/install.html)
+The vector tiles are generated from the GeoPackages using:
+
+- [GeoServer](https://geoserver.org/)
+
+- [Vector Tiles Extension](https://docs.geoserver.org/stable/en/user/extensions/vectortiles/install.html)
+
 
 For RiskProfiler purposes only the following GeoPackages are required to create the vector tiles:
 - {eqScenario}_indicators_s
