@@ -603,19 +603,129 @@ TODO
 </details>
 
 <details>
-<summary><h2>9. Generate GeoPackage files (?)</h2></summary>
+<summary><h2>9. Generate GeoPackage files</h2></summary>
+Currently, the GeoPackages are generated after a successful stack build on a windows environment a batch file. The batch file relies on: [GDAL ogr2ogr](https://gdal.org/programs/ogr2ogr.html) and [7zip](https://www.7-zip.org/).
 
-TODO (Is this the right place?)
+The batch file uses ogr2ogr to convert the tables from the PostgreSQL database into GeoPackages and 7zip to compress the GeoPackages afterward. The names of the GeoPackages are based on the same names in the PostgreSQL tables.
+
+A sample bat script for for the latest 13 scenario DSRA outputs can be found in [here](https://github.com/OpenDRR/opendrr-data-store/blob/master/scripts/Data%20Export/3.create_dsra_outputs_combined_Apr2023_13_new_scenarios.bat).
+
+Sample snippet from the script above for indicators_s GeoPackages:
+
+    REM Geopackage dsra, _indicators_s
+	FOR %%x IN (dsra_acm4p9_vedderfault, ^
+	dsra_acm5p0_georgiastraitfault, ^
+	dsra_acm5p0_mysterylake, ^
+	dsra_acm5p2_beaufortfault, ^
+	dsra_acm5p2_vedderfault, ^
+	dsra_acm5p5_southeypoint, ^
+	dsra_acm5p7_southeypoint, ^
+	dsra_acm7p7_queencharlottefault, ^
+	dsra_acm8p0_queencharlottefault, ^
+	dsra_scm5p0_burlingtontorontostructuralzone, ^
+	dsra_scm5p0_rougebeach, ^
+	dsra_scm5p6_gloucesterfault, ^
+	dsra_scm5p9_millesilesfault) DO ogr2ogr -f "gpkg" 	D:\Workspace\data\view_outputs\all_indicators\earthquake_scenarios\%%x_indicators_s.gpkg PG:"host=localhost user=postgres dbname=opendrr password=admin port=5432" -sql "SELECT * FROM results_%%x.%%x_indicators_s" -nln %%x_indicators_s
+	
+	REM earthquake scenarios
+	CD /D "D:\Workspace\data\view_outputs\all_indicators\earthquake_scenarios\" && FOR %%i IN (*.*)	DO 7z.exe a "%%~ni.zip" "%%i"
+	DEL *.gpkg
+
+ The user can adjust the script to include which dsra scenarios to be exported {eqScenario}, where to export the GeoPackages {drive}, {Directory Path} and database information (user=postgres dbname=opendrr password=admin port=5432) by modifying the script accordingly.
+ 
+    REM Geopackage dsra, _indicators_s
+	FOR %%x IN ({eqScenario}) DO ogr2ogr -f "gpkg" {Directory Path}\%%x_indicators_s.gpkg PG:"host=localhost user=postgres dbname=opendrr password=admin port=5432" -sql "SELECT * FROM results_%%x.%%x_indicators_s" -nln %%x_indicators_s
+
+	REM earthquake scenarios
+		CD /{drive} "{Directory Path}\" && FOR %%i IN (*.*)	DO 7z.exe a "%%~ni.zip" "%%i"
+	DEL *.gpkg
+
+
+In the script, the following outputs are generated per scenario:
+- {eqScenario}_indicators_b
+	- building level indicators
+- {eqScenario}_indicators_s
+	- sauid level indicators
+- {eqScenario}_indicators_csd
+	- census subdivision level indicators
+- {eqScenario}_indicators_shakemap
+	- shakemap points
+- {eqScenario}_indicators_shakemap_hexgrid_1km
+	- shakemap point max values attributed to a EPSG 3857 1km hexgrid with shorelines clipped
+- {eqScenario}_indicators_shakemap_hexgrid_1km_uc
+	- shakemap point max values attributed to a EPSG 3857 1km hexgrid with shorelines unclipped
+- {eqScenario}_indicators_shakemap_hexgrid_5km
+	- shakemap point max values attributed to a EPSG 3857 5km hexgrid with shorelines clipped
+- {eqScenario}_indicators_shakemap_hexgrid_5km_uc
+	 - shakemap point max values attributed to a EPSG 3857 5km hexgrid with shorelines unclipped
+- {eqScenario}_indicators_shakemap_hexgrid_10km
+	-  shakemap point max values attributed to a EPSG 3857 10km hexgrid with shorelines clipped
+- {eqScenario}_indicators_shakemap_hexgrid_10km_uc
+	-	shakemap point max values attributed to a EPSG 3857 10km hexgrid with shorelines unclipped
+- {eqScenario}_indicators_shakemap_hexgrid_25km
+	-	shakemap point max values attributed to a EPSG 3857 25km hexgrid with shorelines clipped
+- {eqScenario}_indicators_shakemap_hexgrid_25km_uc
+	-	shakemap point max values attributed to a EPSG 3857 25km hexgrid with shorelines unclipped
+- {eqScenario}_indicators_shakemap_hexgrid_50km_uc
+	-	shakemap point max values attributed to a EPSG 3857 50km hexgrid with shorelines unclipped
+- {eqScenario}_indicators_shakemap_hexgrid_100km_uc
+	-	shakemap point max values attributed to a EPSG 3857 100km hexgrid with shorelines unclipped
+ - shakemap_scenario_extents
+	 - table showing extents (polygon) of each scenario in the PostgreSQL database
 </details>
-
 <details>
 <summary><h2>10. Generate vector tiles</h2></summary>
+The vector tiles are generated from the GeoPackages using [GeoServer](https://geoserver.org/) and the [Vector Tiles Extension](https://docs.geoserver.org/stable/en/user/extensions/vectortiles/install.html)
 
-TODO
+For RiskProfiler purposes only the following GeoPackages are required to create the vector tiles:
+- {eqScenario}_indicators_s
+- {eqScenario}_indicators_csd
+- {eqScenario}_indicators_shakemap_hexgrid_1km
+- {eqScenario}_indicators_shakemap_hexgrid_5km
+- {eqScenario}_indicators_shakemap_hexgrid_25km
 
-Using GeoServer (or Tippecanoe, ogr2ogr, etc.)
+Each set of geopackage needs **2 sets** of vectors tiles in **EPSG 4326** and **EPSG 900913**. In total for one {eqScenario}, there would be a total of 10 vector tile datasets that are created.
+
+**Steps for running GeoServer**
+ 1. Install GeoServer and Vector Tiles extension (see Notes).
+ 2. Start GeoServer and Open GeoServer Web Portal. Login to Geoserver (default credentials are admin/geoserver).
+ 3. In Tile Caching section => Blobstores => Add new
+	-	Type of BlobStore: File BlobStore, Identifier: opendrr
+	-	Make sure Enabled/Default are checked
+	-	Base Directory: *Whatever directory you want the tiles to be stored* i.e. C:\GeoServer_Tiles\
+	-	Tiles directory layout: SLIPPY
+ 4. In Data section => Stores => Add new Store
+	- Vector Data Sources => GeoPackage
+	- Make sure Workspace is set to the default BlobStore created in step 3, in Connection Parameters browse and select the GeoPackage. Under Data Source Name, add the name of the GeoPackage i.e. {eqScenario}_indicators_s and save.
+ 5. In New Layer, hit Publish on the Layer name that was created in step 4. Scroll down to Bounding Boxes, click Compute from data and Compute from native bounds to get the bounding box extents. Scroll back up to the top and click on Tile Caching tab, ensure metatiling factors are set to 1 tiles wide by 1 tiles high. In Tile Image Format section, check application/vnd.mapbox-vector-tile and uncheck image/jpeg and image/png. Leave all other items default and click Save.
+ 6.  In Tile Caching section => Tile Layers
+		  - Select seed/Truncate for the layer you want to create the layers
+		-	Number of tasks to use: Select the number of threads you want this process to use (see Notes)
+		-	EPSG: 4326
+		-	Format: application/vnd.mapbox-vector-tile
+		-	Zoom stop: (see notes)
+		-	Repeat the step for EPSG 900913
+
+ 7. Repeat steps 4 to 7 for all the GeoPackage.
+ 8. Once complete, all the tiles will be located in the default path specified in step 3 i.e. C:\GeoServer_Tiles\. The tiles can then be compressed and uploaded.
+ 9. *Check with Anthony on the steps after.*
+
+
+**Notes**
+- Step 1
+	- -Extension installation mentions to copy all extracted contents to the WEB-INF/lib which can be hard to find. The precise default path in windows is 
+	- > C:\Program Files\GeoServer\webapps\geoserver\WEB-INF\lib
+- Step 6
+	-	Generating the vector tiles requires writing of millions of files, and depending on the size of the scenario, can take hours to generate. **A faster computer with adequate CPU, ram, and storage is recommended when generating the tiles.** Currently the tiles are generated using an AWS EC2 instance (16 vCPUs, 32gb ram, 200gb storage using c6i.4xlarge tier).
+	- Intel CPUs has better performance over AMD
+	- GeoServer supports up to 16 threads at a time, i.e. you can run several processes with 8 threads each and it will run both. If you add another process it will just queue up until one of the processes are completed.
+	- Zoom stop levels for each GeoPackage:
+		- _s, _csd, _1km, _5km = Zoom stop: 14
+		- 25km = Zoom stop: 12
+		
+- General
+	-  While generating the tiles, the Geoserver log (default location C:\Program Files\GeoServer\logs) file grows quite large, it can be safely erased once all the tiles are finished processing. The log file will be recreated once GeoServer starts again.
 </details>
-
 <details>
 <summary><h2>11. Add the new DSRA scenarios to WordPress (by HabitatSeven initially)</h2></summary>
 
