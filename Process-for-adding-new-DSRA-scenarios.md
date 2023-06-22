@@ -1,6 +1,6 @@
 # Process for Adding New DSRA Scenarios
 
-Status: Work-in-progress early draft, last updated on 30 Mar 2023
+Status: Work-in-progress early draft, last updated on June 8, 2023
 
 Please click on ▸/▾ to expand/collapse each section.
 
@@ -516,7 +516,16 @@ Generate the necessary summary, map preview, etc. for:
    - U+202F ` ` NARROW NO-BREAK SPACE (NNBSP) (espace fine insécable) are used before %, », and after «.
    - Typewriter apostrophes (') are replaced with typographic apostrophes (’)
 
-4. Edit docs/_pages/{en,fr}/dsra_scenario_map.md to fix map extents
+4. Calculate or find the map extents, and fill them into appropriate documents:
+   - There are 3 sets of map extents for each earthquake scenarios:
+       - sauid extent
+       - csd extent
+       - 5km extent
+   - Will (@wkhchow) often calculates them and saves them in the Google Docs named Earthquake_Scenario_Extents
+   - Update https://github.com/OpenDRR/riskprofiler/wiki/RiskProfiler-Datasets (started by Joost, updated by Drew, and updated and maintained by Damon)
+       - for Anthony: `cd ~/NRCan/OpenDRR/riskprofiler.wiki` and `git log -p RiskProfiler-Datasets.md` to see past changes
+   - Edit docs/_pages/{en,fr}/dsra_scenario_map.md to fix map extents
+   - TODO: Create a new wiki page to document map extents in more detail.
 
 5. Commit GeoPackage files in FINISHED/geopackages/ directory.
    Don’t forget scenarios_scenario_extents.zip which is found in Will’s OneDrive, e.g:
