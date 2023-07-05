@@ -156,101 +156,167 @@ A magnitude 5.5 rupture scenario near Ottawa along the Gloucester Fault in Const
 **Title:**
 M5.2 Vedder Fault (BC)
 
+**Title-fr:**
+
 **Description-TH:**
 Magnitude 5.2 earthquake scenario along the Vedder Fault which runs northeast along Vedder Mountain. This earthquake is located about 18 km east of Abbotsford City Hall. This fault is not known to be active, but this scenario represents a small but damaging event near Abbotsford town centre.
+
+**Description-TH-fr:**
+Scénario de séisme de magnitude 5,2 le long de la faille de Vedder qui s’étend vers le nord-est le long de la montagne Vedder. Ce séisme est situé à environ 18 km à l’est de l’hôtel de ville d’Abbotsford. Cette faille n’est pas connue pour être active, mais ce scénario représente un événement de faible ampleur mais dommageable près du centre-ville d’Abbotsford.
 
 ## 11. ~~ACM5p0_Burnaby~~ ACM5p0_MysteryLake
 
 **Title:**
 M5.0 Mystery Lake (BC)
 
+**Title-fr:**
+
 **Description-TH:**
 A magnitude 5 earthquake scenario along an unnamed fault located about 15 km north-northeast of Burnaby City Hall and directly south of Mt Elsay. This fault is not known to be active, but this scenario represents a small but damaging event in the North Shore Mountains.
+
+**Description-TH-fr:**
+Un scénario de séisme de magnitude 5 le long d’une faille sans nom située à environ 15 km au nord-nord-est de l’hôtel de ville de Burnaby et directement au sud du mont Elsay. Cette faille n’est pas connue pour être active, mais ce scénario représente un événement de faible ampleur mais dommageable dans les montagnes du North Shore.
 
 ## 12. ~~ACM5p7_Ladysmith~~ ACM5p7_SoutheyPoint
 
 **Title:**
 M5.7 Southey Point (BC)
 
+**Title-fr:**
+
 **Description-TH:**
 Magnitude 5.7 earthquake scenario located directly southeast of Ladysmith Town Centre. This fault is not known to be active, but this scenario represents a small but damaging event near Ladysmith and Burleith Arm.
+
+**Description-TH-fr:**
+Scénario de séisme de magnitude 5,7 situé directement au sud-est du centre ville de Ladysmith. Cette faille n’est pas connue pour être active, mais ce scénario représente un événement faible mais dommageable près de Ladysmith et de Burleith Arm.
 
 ## 13. ~~ACM4p9_MatsquiMain2~~ ACM4p9_VedderFault
 
 **Title:**
 M4.9 Vedder Fault (BC)
 
+**Title-fr:**
+
 **Description-TH:**
 Magnitude 4.9 earthquake scenario along the Vedder Fault which runs northeast along Vedder Mountain. This earthquake is located about 18 km east of Abbotsford City Hall. This fault is not known to be active, but this scenario represents a small but damaging event near Abbotsford town centre.
+
+**Description-TH-fr:**
+Scénario de séisme de magnitude 4,9 le long de la faille de Vedder qui s’étend au nord-est le long de la montagne Vedder. Ce séisme est situé à environ 18 km à l’est de l’hôtel de ville d’Abbotsford. Cette faille n’est pas connue pour être active, mais ce scénario représente un événement de faible ampleur mais dommageable près du centre-ville d’Abbotsford.
 
 ## 14. ~~SCM5p9_Montreal~~ SCM5p9_MillesIlesFault
 
 **Title:**
-M5.9 Milles Iles Fault (QC) [TODO: Milles-Îles?]
+M5.9 Milles-ÎIes Fault (QC) [TODO: Check if Milles-Îles is good.  Abbotsford in QC?]
+
+**Title-fr:**
 
 **Description-TH:**
-A magnitude 5.9 earthquake near Montreal, along the Milles Iles Fault. This fault is not known to be active, but this scenario represents a small but damaging event near Abbotsford town centre.
+A magnitude 5.9 earthquake near Montreal, along the Milles-Îles Fault. This fault is not known to be active, but this scenario represents a small but damaging event near Abbotsford town centre.
+
+**Description-TH-fr:**
+Un séisme de magnitude 5,9 près de Montréal, le long de la faille des Milles-Îles. Cette faille n’est pas connue pour être active, mais ce scénario représente un événement de faible ampleur mais dommageable près du centre-ville d’Abbotsford.
 
 ## 15. ~~SCM5p6_Ottawa~~ SCM5p6_GloucesterFault
 
 **Title:**
 M5.6 Gloucester Fault (ON)
 
+**Title-fr:**
+
 **Description-TH:**
 A magnitude 5.6 rupture scenario near Ottawa along the Gloucester Fault in the south of the city. This fault is not known to be active, but this scenario is representative of seismicity in the Ottawa Valley.
+
+**Description-TH-fr:**
+Scénario de rupture de magnitude 5,6 près d’Ottawa, le long de la faille de Gloucester, au sud de la ville. Cette faille n’est pas connue pour être active, mais ce scénario est représentatif de la sismicité dans la vallée de l’Outaouais.
 
 ## 16. ~~ACM5p2_PortAlberni~~ ACM5p2_BeaufortFault
 
 **Title:**
 M5.2 Beaufort Fault (BC)
 
+**Title-fr:**
+
 **Description-TH:**
 Scenario for a magnitude 5.2 shallow crustal earthquake along the Beaufort Range Fault (Lynch et al., 2017). This fault may have ruptured in the 1946 magnitude 7.3 Vancouver Island Earthquake (Rogers and Hasegawa, 1978).
+
+**Description-TH-fr:**
+Scénario d’un séisme de magnitude 5,2 en croûte terrestre peu profonde le long de la faille de la chaîne de Beaufort (Lynch et al., 2017). Cette faille pourrait s’être rompue lors du séisme de l’île de Vancouver de magnitude 7,3 survenu en 1946 (Rogers et Hasegawa, 1978).
 
 ## 17. ~~ACM7p7_QueenCharlotte~~ ACM7p7_QueenCharlotteFault
 
 **Title:**
 M7.7 Queen Charlotte Fault (BC)
 
+**Title-fr:**
+
 **Description-TH:**
 Magnitude 7.7 rupture along the Queen Charlotte Fault. This shallow earthquake on the vertical Queen Charlotte Fault is slightly different and closer to population centres than the magnitude 7.8 earthquake that occurred in 2012.
+
+**Description-TH-fr:**
+Rupture de magnitude 7,7 le long de la faille de la Reine Charlotte. Ce séisme peu profond sur la faille verticale de la Reine Charlotte est légèrement différent et plus proche des centres de population que le séisme de magnitude 7,8 survenu en 2012.
 
 ## 18. ~~ACM5p0_Richmond~~ ACM5p0_GeorgiaStraitFault
 
 **Title:**
 M5.0 Georgia Strait Fault (BC)
 
+**Title-fr:**
+
 **Description-TH:**
 A magnitude 5.0 earthquake scenario based on the fault plane from a magnitude 4.6 earthquake in 1997 (Cassidy et al., 2000). This shallow fault is near Bowen Island in the Strait of Georgia, and could pose significant challenges due to its proximity to Metro Vancouver.
+
+**Description-TH-fr:**
+Un scénario de séisme de magnitude 5,0 basé sur le plan de faille d’un séisme de magnitude 4,6 survenu en 1997 (Cassidy et al., 2000). Cette faille peu profonde se trouve près de l’île de Bowen, dans le détroit de Géorgie, et pourrait poser des problèmes importants en raison de sa proximité avec Metro Vancouver.
 
 ## 19. ~~ACM8p0_SkeenaQueenCharlotteE~~ ACM8p0_QueenCharlotteFault
 
 **Title:**
 M8.0 Queen Charlotte Fault (BC)
 
+**Title-fr:**
+
 **Description-TH:**
 Magnitude 8.0 rupture along the Queen Charlotte Fault. This shallow earthquake on the vertical Queen Charlotte Fault is slightly different and closer to population centres than the magnitude 7.8 earthquake that occurred in 2012.
+
+**Description-TH-fr:**
+Rupture de magnitude 8,0 le long de la faille de la Reine Charlotte. Ce séisme peu profond sur la faille verticale de la Reine Charlotte est légèrement différent et plus proche des centres de population que le séisme de magnitude 7,8 survenu en 2012.
 
 ## 20. ~~SCM5p0_Toronto_BTSZ~~ SCM5p0_BurlingtonTorontoStructuralZone
 
 **Title:**
 M5.0 Burlington-Toronto Structural Zone (ON) [TODO: is there a hyphen in Burlington-Toronto or not?]
 
+**Title-fr:**
+
 **Description-TH:**
 Magnitude 5.0 earthquake along the Burlington Toronto Structural Zone (Wallach et al., 1998). This fault is not known to be active but demonstrates a plausible earthquake scenario for Toronto region.
+
+**Description-TH-fr:**
+Séisme de magnitude 5,0 le long de la zone structurale de Burlington-Toronto (Wallach et al., 1998). Cette faille n’est pas connue pour être active, mais elle constitue un scénario plausible de séisme pour la région de Toronto.
 
 ## 21. ~~SCM5p0_Toronto_CMMBZ~~ SCM5p0_RougeBeach
 
 **Title:**
-M5.0 RougeBeach (ON)
+M5.0 Rouge Beach (ON)
+
+**Title-fr:**
+M5,0 la plage de la Rouge (ON)
 
 **Description-TH:**
 Magnitude 5.0 earthquake scenario under Lake Ontario, very close to Toronto. This fault is not known to be active but demonstrates a plausible earthquake scenario for Toronto region.
+
+**Description-TH-fr:**
+Scénario de séisme de magnitude 5,0 sous le lac Ontario, tout près de Toronto. Cette faille n’est pas connue pour être active, mais elle constitue un scénario plausible de séisme pour la région de Toronto.
 
 ## 22. ~~ACM5p5_Tsussie6~~ ACM5p5_SoutheyPoint
 
 **Title:**
 M5.5 Southey Point (BC)
 
+**Title-fr:**
+
 **Description-TH:**
 Magnitude 5.5 earthquake scenario located directly southeast of Ladysmith Town Centre. This fault is not known to be active, but this scenario represents a small but damaging event near Ladysmith and Burleith Arm.
+
+**Description-TH-fr:**
+Scénario de séisme de magnitude 5,5 situé directement au sud-est du centre ville de Ladysmith. Cette faille n’est pas connue pour être active, mais ce scénario représente un événement faible mais dommageable près de Ladysmith et de Burleith Arm.
