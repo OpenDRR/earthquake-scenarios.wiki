@@ -72,6 +72,9 @@ M7,5 Val-des-Bois (QC)
 **Description-RP:**
 In 2010 a magnitude 5.0 earthquake occurred near Val-des-Bois, Quebec, and it produced the strongest shaking ever felt in Ottawa. Based on current science, an event like this could reach a magnitude of 7.5 or potentially even slightly larger. This scenario visualizes the effects of that larger earthquake, and represents a severe case for Ottawa.
 
+**Description-RP:** (revised 07/07/23)
+In 2010 a magnitude 5.0 earthquake occurred near Val-des-Bois, Quebec, and it produced the strongest shaking ever felt in Ottawa. Based on current science, the maximum possible size that an event like this could reach is about a magnitude of 7.5. This scenario visualizes the effects of that largest earthquake, and represents a very severe case for Ottawa.
+
 **Description-RP-fr:** _[TODO: Different from English]_
 Scénario de planification pour Ottawa utilisant la géométrie de l'hypocentre et du plan de faille du tremblement de terre de 2010 à Val-de-bois, QC, d'après Ma & Motazedian, 2012 et Atkinson & Assatourians, 2010. Ce scénario utilise un événement de plus grande magnitude que ceux qui ont été observés à ce jour pour cet endroit, dans les limites du modèle national d'aléa sismique. La magnitude maximale de 7,95 est obtenue de CanSHM6 pour la région de la GATINEAU.
 
@@ -213,6 +216,9 @@ M5.9 Milles-ÎIes Fault (QC) [TODO: Check if Milles-Îles is good.  Abbotsford i
 **Description-TH:**
 A magnitude 5.9 earthquake near Montreal, along the Milles-Îles Fault. This fault is not known to be active, but this scenario represents a small but damaging event near Abbotsford town centre.
 
+**Description-TH:** (revised 07/07/23)
+A magnitude 5.9 earthquake near Montreal, along the Milles-Îles Fault. This fault is not known to be active, but this scenario represents a small but damaging event near the City of Montreal.
+
 **Description-TH-fr:**
 Un séisme de magnitude 5,9 près de Montréal, le long de la faille des Milles-Îles. Cette faille n’est pas connue pour être active, mais ce scénario représente un événement de faible ampleur mais dommageable près du centre-ville d’Abbotsford.
 
@@ -239,6 +245,9 @@ M5.2 Beaufort Fault (BC)
 **Description-TH:**
 Scenario for a magnitude 5.2 shallow crustal earthquake along the Beaufort Range Fault (Lynch et al., 2017). This fault may have ruptured in the 1946 magnitude 7.3 Vancouver Island Earthquake (Rogers and Hasegawa, 1978).
 
+**Description-TH:** (revised 07/07/23)
+The Beaufort fault in Eastern Vancouver Island is probably an active fault, near Courtenay/Comox/Cumberland. Based on current science, this fault may have ruptured in the 1946 magnitude 7.3 Vancouver Island Earthquake. This scenario represents a smaller magnitude 5.2 event.
+
 **Description-TH-fr:**
 Scénario d’un séisme de magnitude 5,2 en croûte terrestre peu profonde le long de la faille de la chaîne de Beaufort (Lynch et al., 2017). Cette faille pourrait s’être rompue lors du séisme de l’île de Vancouver de magnitude 7,3 survenu en 1946 (Rogers et Hasegawa, 1978).
 
@@ -251,6 +260,9 @@ M7.7 Queen Charlotte Fault (BC)
 
 **Description-TH:**
 Magnitude 7.7 rupture along the Queen Charlotte Fault. This shallow earthquake on the vertical Queen Charlotte Fault is slightly different and closer to population centres than the magnitude 7.8 earthquake that occurred in 2012.
+
+**Description-TH:** (revised 07/07/23)
+In 1949 a magnitude 8.1 earthquake occurred on the Queen Charlotte Fault, off the west coast of the Haida Gwaii archipelago. This magnitude 7.7 scenario along the Queen Charlotte Fault is slightly different and closer to population centres than the magnitude 7.8 earthquake that occurred in 2012.
 
 **Description-TH-fr:**
 Rupture de magnitude 7,7 le long de la faille de la Reine Charlotte. Ce séisme peu profond sur la faille verticale de la Reine Charlotte est légèrement différent et plus proche des centres de population que le séisme de magnitude 7,8 survenu en 2012.
@@ -265,6 +277,9 @@ M5.0 Georgia Strait Fault (BC)
 **Description-TH:**
 A magnitude 5.0 earthquake scenario based on the fault plane from a magnitude 4.6 earthquake in 1997 (Cassidy et al., 2000). This shallow fault is near Bowen Island in the Strait of Georgia, and could pose significant challenges due to its proximity to Metro Vancouver.
 
+**Description-TH:** (revised 07/07/23)
+In 1997, a magnitude 4.6 earthquake occurred 3 to 4 km beneath the Strait of Georgia, near Vancouver. This scenario visualizes the effects of that event if it occurred today with a magnitude of 5.0. A magnitude 7.0 Georgia Strait scenario is also provided, and represents a less likely but more consequential case for comparison.
+
 **Description-TH-fr:**
 Un scénario de séisme de magnitude 5,0 basé sur le plan de faille d’un séisme de magnitude 4,6 survenu en 1997 (Cassidy et al., 2000). Cette faille peu profonde se trouve près de l’île de Bowen, dans le détroit de Géorgie, et pourrait poser des problèmes importants en raison de sa proximité avec Metro Vancouver.
 
@@ -278,6 +293,9 @@ M8.0 Queen Charlotte Fault (BC)
 **Description-TH:**
 Magnitude 8.0 rupture along the Queen Charlotte Fault. This shallow earthquake on the vertical Queen Charlotte Fault is slightly different and closer to population centres than the magnitude 7.8 earthquake that occurred in 2012.
 
+**Description-TH:** (revised 07/07/23)
+n 1949 a magnitude 8.1 earthquake occurred on the Queen Charlotte Fault, off the west coast of the Haida Gwaii archipelago. This magnitude 8.0 scenario along the Queen Charlotte Fault is slightly different and closer to population centres than the magnitude 7.8 earthquake that occurred in 2012.
+
 **Description-TH-fr:**
 Rupture de magnitude 8,0 le long de la faille de la Reine Charlotte. Ce séisme peu profond sur la faille verticale de la Reine Charlotte est légèrement différent et plus proche des centres de population que le séisme de magnitude 7,8 survenu en 2012.
 
@@ -290,6 +308,10 @@ M5.0 Burlington-Toronto Structural Zone (ON) [TODO: is there a hyphen in Burling
 
 **Description-TH:**
 Magnitude 5.0 earthquake along the Burlington Toronto Structural Zone (Wallach et al., 1998). This fault is not known to be active but demonstrates a plausible earthquake scenario for Toronto region.
+
+
+**Description-TH:** (revised 07/07/23)
+This is a magnitude 5.0 earthquake scenario along the Burlington Toronto Structural Zone  — a fault near Toronto and its surrounding region. This fault is not known to be active but demonstrates a plausible earthquake scenario for the Toronto region.
 
 **Description-TH-fr:**
 Séisme de magnitude 5,0 le long de la zone structurale de Burlington-Toronto (Wallach et al., 1998). Cette faille n’est pas connue pour être active, mais elle constitue un scénario plausible de séisme pour la région de Toronto.
@@ -305,6 +327,9 @@ M5,0 la plage de la Rouge (ON)
 **Description-TH:**
 Magnitude 5.0 earthquake scenario under Lake Ontario, very close to Toronto. This fault is not known to be active but demonstrates a plausible earthquake scenario for Toronto region.
 
+**Description-TH:** (revised 07/07/23)
+This is a magnitude 5.0 earthquake scenario under Lake Ontario, very close to Toronto. This fault is not known to be active but demonstrates a plausible earthquake scenario for Toronto region.
+
 **Description-TH-fr:**
 Scénario de séisme de magnitude 5,0 sous le lac Ontario, tout près de Toronto. Cette faille n’est pas connue pour être active, mais elle constitue un scénario plausible de séisme pour la région de Toronto.
 
@@ -317,6 +342,9 @@ M5.5 Southey Point (BC)
 
 **Description-TH:**
 Magnitude 5.5 earthquake scenario located directly southeast of Ladysmith Town Centre. This fault is not known to be active, but this scenario represents a small but damaging event near Ladysmith and Burleith Arm.
+
+**Description-TH:** (revised 07/07/23)
+Magnitude 5.0 earthquake scenario located directly southeast of Ladysmith Town Centre. This fault is not known to be active, but this scenario represents a small but damaging event near Ladysmith and Burleith Arm.
 
 **Description-TH-fr:**
 Scénario de séisme de magnitude 5,5 situé directement au sud-est du centre ville de Ladysmith. Cette faille n’est pas connue pour être active, mais ce scénario représente un événement faible mais dommageable près de Ladysmith et de Burleith Arm.
