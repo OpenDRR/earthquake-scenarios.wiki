@@ -294,7 +294,7 @@ M8.0 Queen Charlotte Fault (BC)
 Magnitude 8.0 rupture along the Queen Charlotte Fault. This shallow earthquake on the vertical Queen Charlotte Fault is slightly different and closer to population centres than the magnitude 7.8 earthquake that occurred in 2012.
 
 **Description-TH (revised 07/07/23):**
-n 1949 a magnitude 8.1 earthquake occurred on the Queen Charlotte Fault, off the west coast of the Haida Gwaii archipelago. This magnitude 8.0 scenario along the Queen Charlotte Fault is slightly different and closer to population centres than the magnitude 7.8 earthquake that occurred in 2012.
+In 1949 a magnitude 8.1 earthquake occurred on the Queen Charlotte Fault, off the west coast of the Haida Gwaii archipelago. This magnitude 8.0 scenario along the Queen Charlotte Fault is slightly different and closer to population centres than the magnitude 7.8 earthquake that occurred in 2012.
 
 **Description-TH-fr:**
 Rupture de magnitude 8,0 le long de la faille de la Reine Charlotte. Ce séisme peu profond sur la faille verticale de la Reine Charlotte est légèrement différent et plus proche des centres de population que le séisme de magnitude 7,8 survenu en 2012.
