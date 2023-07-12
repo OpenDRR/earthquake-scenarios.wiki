@@ -165,7 +165,7 @@ A magnitude 5.5 rupture scenario near Ottawa along the Gloucester Fault in Const
 M5.2 Vedder Fault (BC)
 
 **Title-fr:**
-Séisme de magnitude 5,2 sur la faille de Vedder (C. B.)
+Séisme de magnitude 5,2 sur la faille de Vedder (C. B.)  
 M5,2 sur la faille de Vedder (Colombie-Britannique)
 
 **Description-TH:**
@@ -183,7 +183,7 @@ Scénario de séisme de magnitude 5,2 le long de la faille de Vedder qui s’ét
 M5.0 Mystery Lake (BC)
 
 **Title-fr:**
-Séisme de magnitude 5,0 au lac Mystery (C. B.)
+Séisme de magnitude 5,0 au lac Mystery (C. B.)  
 M5,0 au lac Mystery (Colombie-Britannique)
 
 **Description-TH:**
@@ -201,7 +201,7 @@ Un scénario de séisme de magnitude 5 le long d’une faille sans nom située �
 M5.7 Southey Point (BC)
 
 **Title-fr:**
-Séisme de magnitude 5,7 à la pointe Southey (C. B.)
+Séisme de magnitude 5,7 à la pointe Southey (C. B.)  
 M5,7 à la pointe Southey (Colombie-Britannique)
 
 **Description-TH:**
@@ -219,7 +219,7 @@ Scénario de séisme de magnitude 5,7 situé directement au sud-est du centre vi
 M4.9 Vedder Fault (BC)
 
 **Title-fr:**
-Séisme de magnitude 4,9 sur la faille de Vedder (C. B.)
+Séisme de magnitude 4,9 sur la faille de Vedder (C. B.)  
 M4.9 sur la faille de Vedder (Colombie-Britannique)
 
 **Description-TH:**
@@ -237,7 +237,7 @@ Scénario de séisme de magnitude 4,9 le long de la faille de Vedder qui s’ét
 M5.9 Milles-ÎIes Fault (QC) [TODO: Check if Milles-Îles is good.  Abbotsford in QC?]
 
 **Title-fr:**
-Séisme de magnitude 5,9 sur la faille des Mille ÎIes (Qc)
+Séisme de magnitude 5,9 sur la faille des Mille ÎIes (Qc)  
 M5,9 sur la faille des Mille ÎIes (Québec)
 
 **Description-TH:**
@@ -258,7 +258,7 @@ Il s’agit d’un scénario de séisme de magnitude 5,9 survenant près de Mont
 M5.6 Gloucester Fault (ON)
 
 **Title-fr:**
-Séisme de magnitude 5,6 sur la faille de Gloucester (Ont.)
+Séisme de magnitude 5,6 sur la faille de Gloucester (Ont.)  
 M5,6 sur la faille de Gloucester (Ontario)
 
 **Description-TH:**
@@ -276,7 +276,7 @@ Scénario de rupture de magnitude 5,6 près d’Ottawa, le long de la faille de 
 M5.2 Beaufort Fault (BC)
 
 **Title-fr:**
-Séisme de magnitude 5,2 sur la faille de Beaufort (C. B.)
+Séisme de magnitude 5,2 sur la faille de Beaufort (C. B.)  
 M5,2 sur la faille de Beaufort (Colombie-Britannique)
 
 **Description-TH:**
@@ -297,7 +297,7 @@ La faille de Beaufort, située dans l’est de l’île de Vancouver, est probab
 M7.7 Queen Charlotte Fault (BC)
 
 **Title-fr:**
-Séisme de magnitude 7,7 sur la faille de la Reine-Charlotte (C. B.)
+Séisme de magnitude 7,7 sur la faille de la Reine-Charlotte (C. B.)  
 M7,7 sur la faille de la Reine-Charlotte (Colombie-Britannique)
 
 **Description-TH:**
@@ -318,7 +318,7 @@ En 1949, un séisme de magnitude 8,1 s’est produit sur la faille de la Reine C
 M5.0 Georgia Strait Fault (BC)
 
 **Title-fr:**
-Séisme de magnitude 4,9 sur la faille du détroit de Georgia (C. B.)
+Séisme de magnitude 4,9 sur la faille du détroit de Georgia (C. B.)  
 M4,9 sur la faille du détroit de Georgia (Colombie-Britannique)
 
 **Description-TH:**
@@ -339,7 +339,7 @@ En 1997, un séisme de magnitude 4,6 s’est produit à 3 ou 4 km sous la surfac
 M8.0 Queen Charlotte Fault (BC)
 
 **Title-fr:**
-Séisme de magnitude 8,0 sur la faille de la Reine-Charlotte (C. B.)
+Séisme de magnitude 8,0 sur la faille de la Reine-Charlotte (C. B.)  
 M8,0 sur la faille de la Reine-Charlotte (Colombie-Britannique)
 
 **Description-TH:**
@@ -361,7 +361,7 @@ En 1949, un séisme de magnitude 8,1 s’est produit sur la faille de la Reine C
 M5.0 Burlington-Toronto Structural Zone (ON) [TODO: is there a hyphen in Burlington-Toronto or not?]
 
 **Title-fr:**
-Séisme de magnitude 5,0 dans la zone structurale de Burlington Toronto (Ont.)
+Séisme de magnitude 5,0 dans la zone structurale de Burlington Toronto (Ont.)  
 M5,0 dans la zone structurale de Burlington Toronto (Ontario)
 
 **Description-TH:**
@@ -382,7 +382,7 @@ Il s’agit d’un scénario de séisme de magnitude 5,0 survenant le long de la
 M5.0 Rouge Beach (ON)
 
 **Title-fr:**
-Séisme de magnitude 5,0 à la plage de la Rouge (Ont.)
+Séisme de magnitude 5,0 à la plage de la Rouge (Ont.)  
 M5,0 à la plage de la Rouge (Ontario)
 
 **Description-TH:**
@@ -403,7 +403,7 @@ Il s’agit d’un scénario de séisme de magnitude 5,0 survenant sous le lac O
 M5.5 Southey Point (BC)
 
 **Title-fr:**
-Séisme de magnitude 5,5 à la pointe Southey (C. B.)
+Séisme de magnitude 5,5 à la pointe Southey (C. B.)  
 M5,5 à la pointe Southey (Colombie-Britannique)
 
 **Description-TH:**
