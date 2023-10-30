@@ -744,19 +744,26 @@ Each set of geopackage needs **2 sets** of vectors tiles in **EPSG 4326** and **
 - General
 	-  While generating the tiles, the Geoserver log (default location C:\Program Files\GeoServer\logs) file grows quite large, it can be safely erased once all the tiles are finished processing. The log file will be recreated once GeoServer starts again.
 </details>
+
 <details>
-<summary><h2>11. Add the new DSRA scenarios to WordPress (by HabitatSeven initially)</h2></summary>
+<summary><h2>11. Add records to FGP/open.canada.ca </h2></summary>
+
+TODO
+</details>
+<details>
+<summary><h2>12. Add the new DSRA scenarios to WordPress (by HabitatSeven initially)</h2></summary>
 
 TODO
 </details>
 
 <details>
-<summary><h2>12. Deploy to AWS for RiskProfiler, Kibana dashboard, etc. (Arash)</h2></summary>
+<summary><h2>13. Deploy to AWS for RiskProfiler, Kibana dashboard, etc. (Arash)</h2></summary>
 
 TODO
 
 See "Riskprofiler Deployment Process - v2.docx" by Arash Malekzadeh (GCDocs)
 </details>
+
 
 ----
 
