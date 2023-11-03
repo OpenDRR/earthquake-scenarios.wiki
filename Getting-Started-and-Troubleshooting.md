@@ -6,8 +6,9 @@
 
 - Git
 - Git-LFS (on macOS: `brew install git git-lfs`)
-- Python 3.6, 3.7 or 3.8 (e.g. 3.8.18)  (Incompatible with 3.9 and above.)
-    - macOS Monterey comes with Python 3.8.9, but probably can’t use it due to possible “sqlite3.OperationalError: table sqlite_master may not be modified” error; see below.
+- Python 3.6, 3.7 or 3.8 (e.g. 3.8.18)  (OpenQuake Engine 3.11.x is incompatible with Python 3.9 and above.)
+    - On Python.org, the latest and final pre-compiled version (for macOS and Windows) is 3.8.10, see [Python Release Python 3.8.10 | Python.org](https://www.python.org/downloads/release/python-3810/).
+    - Example: macOS Monterey comes with Python 3.8.9, but probably can’t use it due to possible “sqlite3.OperationalError: table sqlite_master may not be modified” error; see below.
     - Double-check that `pip3` points to the correct version (e.g. Python 3.8 and not Python 3.10)
 - OpenQuake Engine 3.11.5
     - `git clone https://github.com/gem/oq-engine.git --branch=engine-3.11`; `python3 install.py devel`.
