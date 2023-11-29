@@ -758,7 +758,7 @@ Steps:
     -   For thumbnails, take a snapshot of the scenario from the ArcGIS online map viewer once the ESRI REST services are set up and available for the scenario.
     -   Update Map and Data Resources as needed, similar to other scenarios. This usually includes ESRI REST, WMS, GeoPackage (points, polygons, shakemap), data dictionary, Openfile, and GitHub Repository links.
    
-   "ESRI REST services need to be set up by individuals at FGP, requiring some preparation before initiating the process. Templates have been created and are available on [GCDocs](https://gcdocs.gc.ca/nrcan-rncan/llisapi.dll?func=ll&objId=87677785&objAction=browse&viewType=1) to assist with the preparation.
+   ESRI REST services need to be set up by individuals at FGP, requiring some preparation before initiating the process. Templates have been created and are available on [GCDocs](https://gcdocs.gc.ca/nrcan-rncan/llisapi.dll?func=ll&objId=87677785&objAction=browse&viewType=1) to assist with the preparation.
 
 What's included:
 
