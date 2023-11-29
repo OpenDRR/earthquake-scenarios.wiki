@@ -747,8 +747,34 @@ Each set of geopackage needs **2 sets** of vectors tiles in **EPSG 4326** and **
 
 <details>
 <summary><h2>11. Add records to FGP/open.canada.ca </h2></summary>
+Every generated scenario needs to include a metadata record on the internal GoC only [FGP (Federal Geospatial Platform)](https://gcgeo.gc.ca/en/index.html). Once approved by a reviewer, the record is released to the public and becomes searchable through the [Open Canada](https://open.canada.ca/en) site and [GEO.ca](https://geo.ca/) sites.
 
-TODO
+Steps:
+
+-   Log in to FGP or create an account if you don't have one.
+-   In the search bar, enter keywords such as 'Canada's National Earthquake Scenario Catalogue' and click on the first record. This will take you to the scenario catalog page, where each earthquake scenario is linked.
+-   Choose any scenario to load into the record. For convenience, it's best to use an existing scenario, save it as a new record, and then edit the new record to add the details of the new scenario. To do this, select 'Save as' from the dropdown menu on the right and click Apply. Edit the record with the new scenario details in English/French where applicable.
+    -   Obtain Geographic Bounding Box coordinates by loading the sauid indicators in QGIS and identifying the extents.
+    -   For thumbnails, take a snapshot of the scenario from the ArcGIS online map viewer once the ESRI REST services are set up and available for the scenario.
+    -   Update Map and Data Resources as needed, similar to other scenarios. This usually includes ESRI REST, WMS, GeoPackage (points, polygons, shakemap), data dictionary, Openfile, and GitHub Repository links.
+   
+   "ESRI REST services need to be set up by individuals at FGP, requiring some preparation before initiating the process. Templates have been created and are available on [GCDocs](https://gcdocs.gc.ca/nrcan-rncan/llisapi.dll?func=ll&objId=87677785&objAction=browse&viewType=1) to assist with the preparation.
+
+What's included:
+
+-   **dsra_prep.tbx**:
+
+       -   FGP prefers data in file geodatabase format, and projected to their standard (NAD_1983_Canada_Atlas_Lambert). This tool assists in converting GeoPackage outputs (shakemap hexgrid at 1km, 5km, and 25km) into a new file geodatabase and reproject the data. Follow the toolbox instructions for successful execution.
+       
+-   **dsra_en_10p8_template.mxd and dsra_fr_10p8_template.mxd**:
+    
+    -   ArcMap 10.8 scenario templates with all necessary layers and pre-defined symbology. Replace layer and description names with the correct magnitude (M{#}), scenario name ({Scenario}), and province/territory ({P/T}). The French version has official translations in the French MXD.
+    -   Layers need fixing and updating to the correct source. Once done, save the map documents in 10.7 format as FGP operates on ArcMap 10.7. *(File -> Save A Copy -> Save as type -> ArcMap 10.7 Document)*
+
+-   **Scenario Shakemap Hexbin 1km, 5km, and 25km layer files**:
+    -   These contain symbology for the shakemap and are preloaded into the MXD templates.
+
+Once all preparations are complete, upload the 10.7 MXDs (en, fr) and associated data to [SharePoint (internal)](https://041gc.sharepoint.com/sites/msteams_be75ff_339209/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2Fmsteams%5Fbe75ff%5F339209%2FShared%20Documents%2FGeneral%2FIncoming%2FEarthquakes&p=true&ga=1), then contact FGP to initiate the process.
 </details>
 <details>
 <summary><h2>12. Add the new DSRA scenarios to WordPress (by HabitatSeven initially)</h2></summary>
