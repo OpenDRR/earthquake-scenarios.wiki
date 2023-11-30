@@ -747,6 +747,7 @@ Each set of geopackage needs **2 sets** of vectors tiles in **EPSG 4326** and **
 
 <details>
 <summary><h2>11. Add records to FGP/open.canada.ca </h2></summary>
+
 Every generated scenario needs to include a metadata record on the internal GoC only [FGP (Federal Geospatial Platform)](https://gcgeo.gc.ca/en/index.html). Once approved by a reviewer, the record is released to the public and becomes searchable through the [Open Canada](https://open.canada.ca/en) site and [GEO.ca](https://geo.ca/) sites.
 
 Steps:
