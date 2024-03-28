@@ -1,5 +1,15 @@
 [incomplete draft, work-in-progress]
 
+## Main points
+
+- OQ 3.11 needs Python 3.8 which is old, whereas newer macOS comes with Python 3.10 or higher.
+- Multiple versions of Python (esp. on macOS), often from multiple sources (from macOS, from python.org, from Homebrew (pre-compiled), from Homebrew's pyenv) with e.g. symlinks to `python`/`python3`/`pip` of mixed version is often the culprit.
+- `sqlite3.OperationalError: table sqlite_master may not be modified` (See gem/oq-engine#9270)
+- Lingering OQ process may need to be manually killed?
+- `brew install parallel`
+
+
+
 ## Getting Started
 
 ### Prerequisites for earthquake-scenarios v1.2.3
@@ -33,6 +43,8 @@ After activating OpenQuake environment (`source ~/openquake/bin/activate`):
 - bash -e -x scripts/run_OQStandard.sh ACM7p3_LeechRiverFullFault -h -d -r -b
 
 ## Troubleshooting
+
+### OpenQuake giving 
 
 ### Where is the OpenDRR/CanadaSHM6 repository?
 
